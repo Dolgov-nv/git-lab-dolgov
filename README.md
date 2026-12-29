@@ -17,3 +17,7 @@
 
 1. [Интерактивный тренажер по Git (Stepik)](certificates/cert1.pdf)
 2. [Введение в Git (Хекслет)](certificates/cert2.pdf)
+
+## Сайт проекта (GitHub Pages)
+
+Страница-визитка доступна по адресу: https://github.io
