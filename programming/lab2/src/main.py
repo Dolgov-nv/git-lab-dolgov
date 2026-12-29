@@ -6,10 +6,15 @@ users = [
 ]
 
 def filter_users(data, **kwargs):
+    """Фильтрует список словарей по переданным именованным аргументам."""
     return [item for item in data if all(item.get(k) == v for k, v in kwargs.items())]
 
 def print_users(title, user_list):
+    """Выводит отформатированный список найденных пользователей."""
     print(f'=== {title} ===')
+    if not user_list:
+        print('Совпадений не найдено.')
+        return
     for u in user_list:
         print(f"{u['name']}, {u['age']} лет, г. {u['city']}")
 
