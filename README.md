@@ -20,4 +20,4 @@
 
 ## Сайт проекта (GitHub Pages)
 
-Страница-визитка доступна по адресу: https://github.io/git-lab-dolgov/
+Страница-визитка доступна по адресу: https://dolgov-nv.github.io/git-lab-dolgov/
