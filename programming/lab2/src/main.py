@@ -6,11 +6,13 @@ users = [
 ]
 
 def filter_users(data, **kwargs):
-    result = []
-    for item in data:
-        if all(item.get(k) == v for k, v in kwargs.items()):
-            result.append(item)
-    return result
+    return [item for item in data if all(item.get(k) == v for k, v in kwargs.items())]
+
+def print_users(title, user_list):
+    print(f'=== {title} ===')
+    for u in user_list:
+        print(f"{u['name']}, {u['age']} лет, г. {u['city']}")
 
 if __name__ == '__main__':
-    print(filter_users(users, age=22))
+    print_users('Пользователи из Чебоксар', filter_users(users, city='Чебоксары'))
+    print_users('Возраст 22, г. Казань', filter_users(users, age=22, city='Казань'))
